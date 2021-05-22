@@ -1,10 +1,10 @@
 Start with great articles about external ballistics on wiki:
 
-* [Projectile_motion](https://en.wikipedia.org/wiki/Projectile_motion)
-* [Drag_coefficient](https://en.wikipedia.org/wiki/Drag_coefficient)
-* [Ballistic_coefficient](https://en.wikipedia.org/wiki/Ballistic_coefficient)
-* [External_ballistics](https://en.wikipedia.org/wiki/External_ballistics)
-* [Density_of_air](https://en.wikipedia.org/wiki/Density_of_air)
+* [Projectile motion](https://en.wikipedia.org/wiki/Projectile_motion)
+* [Drag coefficient](https://en.wikipedia.org/wiki/Drag_coefficient)
+* [Ballistic coefficient](https://en.wikipedia.org/wiki/Ballistic_coefficient)
+* [External ballistics](https://en.wikipedia.org/wiki/External_ballistics)
+* [Density of air](https://en.wikipedia.org/wiki/Density_of_air)
 
 Books:
 
